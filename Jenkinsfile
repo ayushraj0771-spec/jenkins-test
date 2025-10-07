@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   environment {
-    DOCKER_REGISTRY = 'rajkishore7414' // change this if your Docker Hub username is different
+    DOCKER_REGISTRY = 'RajAyush07' // change this if your Docker Hub username is different
     IMAGE_NAME = 'my-nodejs-app'
   }
 
@@ -10,7 +10,7 @@ pipeline {
 
     stage('Checkout Source') {
       steps {
-        git url: 'https://github.com/rajkishore7414/jenkins-test.git', branch: 'main'
+        git url: 'https://github.com/ayushraj0771/jenkins-test.git', branch: 'main'
       }
     }
 
