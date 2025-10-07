@@ -10,7 +10,7 @@ pipeline {
 
     stage('Checkout Source') {
       steps {
-        git url: 'https://github.com/ayushraj0771/jenkins-test.git', branch: 'main'
+        git url: 'https://github.com/ayushraj0771-spec/jenkins-test.git', branch: 'main'
       }
     }
 
